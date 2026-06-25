@@ -1,0 +1,94 @@
+@import url('https://fonts.googleapis.com/css2?family=Google+Sans:ital,opsz,wght@0,17..18,400..700;1,17..18,400..700&display=swap');
+
+*{
+    margin: 0px;
+    padding: 0px;
+    box-sizing: border-box;
+    
+    font-family: Arial, Helvetica, sans-serif;
+}
+
+body{
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    min-height: 100vh;
+    color: white;
+    padding: 20px;
+}
+
+.conteiner{
+    width: 100%;
+    max-width: 450px; /* Largura máxima ideal para PC e celular */
+    padding: 40px;
+    border-radius: 8px;
+}
+
+@media (max-width: 768px) {
+  .coluna1 {
+    width: 100%;        /* Ocupa toda a largura para não quebrar a tela */
+    box-sizing: border-box; /* Garante que margens não joguem o conteúdo para o lado */
+  }
+}
+
+.coluna1{
+  width: 50%;           /* Ajuste a largura que desejar para o PC */
+  margin: 0 auto;       /* Centraliza a coluna na tela do computador */
+}
+
+h1{
+    color: black;
+    margin-bottom: 10px;
+    text-align: center;
+}
+
+.input1 input{
+    position: absolute;
+    border-radius: 5px;
+    width: 180px;
+    height: 25px;
+    border: 2px solid rgba(255, 255, 255, 0);
+    box-shadow: 0 8px 32px 0 rgba(31, 38, 135, 0.37);
+    outline: none;
+    margin-top: -10px;
+}
+
+.input2 input{
+    position: absolute;
+    border-radius: 5px;
+    width: 180px;
+    height: 25px;
+    border: 2px solid rgba(255, 255, 255, 0);
+    box-shadow: 0 8px 32px 0 rgba(31, 38, 135, 0.37);
+    outline: none;
+    margin-top: 5px;
+}
+
+.input3 input{
+    position: absolute;
+    border-radius: 5px;
+    width: 180px;
+    height: 25px;
+    border: 2px solid rgba(255, 255, 255, 0);
+    box-shadow: 0 8px 32px 0 rgba(31, 38, 135, 0.37);
+    outline: none;
+    margin-top: 20px;
+}
+
+
+.button button{
+    position: absolute;
+    border: 1px solid rgba(128, 128, 128, 0.637);
+    background-color: rgb(229, 9, 20);
+    color: white;
+    border-radius: 10px;
+    width: 180px;
+    height: 25px;
+    outline: none;
+    align-self: center;
+    margin-top: 40px;
+    cursor: pointer;
+}
+
+

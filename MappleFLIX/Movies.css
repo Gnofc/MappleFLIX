@@ -1,0 +1,155 @@
+@import url('https://fonts.googleapis.com/css2?family=Google+Sans:ital,opsz,wght@0,17..18,400..700;1,17..18,400..700&display=swap');
+
+* {
+    margin: 3px;
+    padding: 4px;
+    box-sizing: border-box;
+    background-color: black;
+    font-family: Arial, Helvetica, sans-serif;
+}
+
+.films {
+    font-size: 15px;
+    color: goldenrod;
+    margin-top: 30px;
+    cursor: pointer;
+}
+
+.capa-movie1 img {
+    border: 2px, solid black;
+    width: 200px;
+    height: 350px;
+    margin-left: -10px;
+    border-radius: 20px;
+    transition: transform (0.5s);
+}
+
+.capa-movie1 img:hover {
+    cursor: pointer;
+    transform: scale(1.10);
+}
+
+
+
+.capa-movie2 img {
+    position: absolute;
+    border: 2px, solid black;
+    width: 180px;
+    height: 350px;
+    margin-left: 205px;
+    margin-top: -370px;
+    border-radius: 15px;
+    transition: transform (0.5s);
+}
+
+.capa-movie2 img:hover {
+    cursor: pointer;
+    transform: scale(1.10);
+}
+
+.capa-movie3 img {
+    position: absolute;
+    border: 2px, solid black;
+    width: 170px;
+    height: 350px;
+    margin-left: 400px;
+    margin-top: -398px;
+    border-radius: 15px;
+    transition: transform (0.5s);
+}
+
+.capa-movie3 img:hover {
+    cursor: pointer;
+    transform: scale(1.10);
+}
+
+.capa-movie4 img {
+    position: absolute;
+    border: 2px, solid black;
+    width: 150px;
+    height: 250px;
+    margin-left: 535px;
+    margin-top: -323px;
+    border-radius: 15px;
+  transition: transform (0.5s);
+}
+
+.capa-movie4 img:hover {
+    cursor: pointer;
+    transform: scale(1.0);
+}
+
+
+.capa-movie5 img {
+    position: absolute;
+    border: 2px, solid black;
+    width: 150px;
+    height: 250px;
+    margin-left: 700px;
+    margin-top: -350px;
+    border-radius: 15px;
+    transition: transform (0.5s);
+}
+
+.capa-movie5 img:hover {
+    cursor: pointer;
+    transform: scale(1.20);
+    
+}
+
+.capa-movie6 img {
+    position: absolute;
+    border: 2px, solid black;
+    width: 150px;
+    height: 250px;
+    margin-left: 855px;
+    margin-top: -395px;
+    border-radius: 15px;
+    transition: transform (0.5s);
+}
+
+.capa-movie6 img:hover {
+    cursor: pointer;
+    transform: scale(1.20);
+    
+}
+    .capa-movie7 img {
+    position: absolute;
+    border: 2px, solid black;
+    width: 150px;
+    height: 250px;
+    margin-left: 980px;
+    margin-top: -395px;
+    border-radius: 15px;
+    transition: transform (0.5s);
+}
+
+
+
+.series {
+    color:  goldenrod;
+    font-size: 15px;
+    margin-top: -70px;
+    cursor: pointer;
+}
+
+.mappleflix{
+    color: rgb(0, 0, 255);
+}
+
+.capa-serie1 img {
+    position: absolute;
+    border: 2px, solid black;
+    width: 150px;
+    height: 250px;
+    margin-left: 25px;
+    margin-top: 10px;
+    border-radius: 15px;
+    transition: transform (0.5s);
+}
+
+.capa-serie1 img:hover {
+    cursor: pointer;
+    transform: scale(1.20);
+}
+
